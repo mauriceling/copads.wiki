@@ -2,7 +2,7 @@ Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, 
 
 > This paper is the first of a series to implement routines to calculate statistical distributions which forms the basis of other statistical tests. 
 
-Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. [Abstract] [PDF] [Zipped Codes]
+Ling, MHT. 2009. Ten Z-test Routines from Gopal Kanji's 100 Statistical Tests. The Python Papers Source Codes 1:5. [[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/68)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/68/91)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/68/92)]
 
 > This paper is the first of a series to implement statistical tests routines. For this manuscript, I chose to implement test routines from Gopal Kanji's book which uses Normal distribution, accounting for 10% of the book. 
 
