@@ -18,6 +18,7 @@ The following is the list of currently tested features in COPADS, separated into
 *  Loose Circular Brainfuck (LCBF; a BrainFuck derivative)
 *  Nucleotide Brainfuck (nBF; a BrainFuck derivative)
 *  Ragaraja (a BrainFuck derivative)
+***
 
 **[Distances between Objects] [file = objectdistances.py]**
 *  [added in v0.4] Minkowski, Manhattan, Canberra, Bray and Curtis, Cosine, Tanimoto
@@ -33,43 +34,33 @@ The following is the list of currently tested features in COPADS, separated into
 *  [added in v0.4.1] Circular file hash
 *  [added in v0.4.1] Repeated file hashing in forward / backward directions
 
-[Mathematical and Physical Constants] [file = constants.py]
+**[Mathematical and Physical Constants] [file = constants.py]**
+*  [added in v0.1] Euler's gamma constant, Golden ratio, 2 - Golden ratio, Pi, 2 Pi, 180 Pi, Half of Pi, Inverse of 180 Pi and 2 Pi, Square root of 2 and 2 Pi, Natural logarithm of 10, 2, and Pi, Inverse of natural logarithm of 10 and 2
 
-    [added in v0.1] Euler's gamma constant
-    [added in v0.1] Golden ratio, 2 - Golden ratio
-    [added in v0.1] Pi, 2 Pi, 180 Pi, Half of Pi
-    [added in v0.1] Inverse of 180 Pi and 2 Pi
-    [added in v0.1] Square root of 2 and 2 Pi
-    [added in v0.1] Natural logarithm of 10, 2, and Pi
-    [added in v0.1] Inverse of natural logarithm of 10 and 2
+**[Mathematical Operations] [file = operations.py]**
+*  [added in v0.2] Sampling with or without replacement
+*  [added in v0.1] Modulus 2, Boolean
 
-[Mathematical Operations] [file = operations.py]
+**[Matrix Data Structures] [file = matrix.py]**
+*  [added in v0.1] Matrix addition, subtraction, multiplication and transposition
+*  [added in v0.1] Element-wise matrix multiplication and division
+*  [added in v0.1] Determinant calculation
+*  [added in v0.1] Matrix minor by row or column
+*  [added in v0.1] Conjugate gradient and bi-conjugate gradient calculation on sparse matrix
 
-    [added in v0.2] Sampling with or without replacement
-    [added in v0.1] Modulus 2, Boolean
+**[Numerical Recipe Functions] [file = nrpy.py]**
+*  [added in v0.1] Bessel function I, J, K, Y and Modified Bessel function
+*  [added in v0.1] Incomplete Beta function
+*  [added in v0.1] Binomial coefficient
+*  [added in v0.1] Chebyshev evaluation
+*  [added in v0.1] Complete and Incomplete Gamma function
+*  [added in v0.1] Error function (a special incomplete gamma function)
+*  [added in v0.1] Complementary error function (a special incomplete gamma function)
+*  [added in v0.1] Continued fraction approx'n of the incomplete gamma function
+*  [added in v0.1] Series approximation to the incomplete gamma function
+*  [added in v0.1] Factorial and its natural logarithm
 
-[Matrix Data Structures] [file = matrix.py]
-
-    [added in v0.1] Matrix addition, subtraction, multiplication and transposition
-    [added in v0.1] Element-wise matrix multiplication and division
-    [added in v0.1] Determinant calculation
-    [added in v0.1] Matrix minor by row or column
-    [added in v0.1] Conjugate gradient and bi-conjugate gradient calculation on sparse matrix
-
-[Numerical Recipe Functions] [file = nrpy.py]
-
-    [added in v0.1] Bessel function I, J, K, Y and Modified Bessel function
-    [added in v0.1] Incomplete Beta function
-    [added in v0.1] Binomial coefficient
-    [added in v0.1] Chebyshev evaluation
-    [added in v0.1] Complete and Incomplete Gamma function
-    [added in v0.1] Error function (a special incomplete gamma function)
-    [added in v0.1] Complementary error function (a special incomplete gamma function)
-    [added in v0.1] Continued fraction approx'n of the incomplete gamma function
-    [added in v0.1] Series approximation to the incomplete gamma function
-    [added in v0.1] Factorial and its natural logarithm
-
-[Sample Statistic] [file = samplestatistics.py]
+**[Sample Statistic] [file = samplestatistics.py]**
 
     [added in v0.3] Covariance and Pearson product-moment correlation in two sample statistics
     [added in v0.3] Linear regression in two sample statistics
