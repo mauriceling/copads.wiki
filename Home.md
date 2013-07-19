@@ -8,5 +8,6 @@ However, I always felt a need to be able to describe algorithms/codes in an un-a
 
 In this respect, I designed BeSSY (Behavioural Specification System) which no more than high-school mathematics (arithmetic, sets theory, functions, and Boolean algebra) as a basis to describe software systems. Functions and logic (in the form of boolean algebra) is an important aspect of computer programming; hence, is a bridge to convert a specification to skeletal source codes.
 
-Other pages in this wiki:
+### Other pages in this wiki
 * [Annotated Publications from this Project](https://github.com/copads/copads/wiki/Annotate-Publications-from-COPADS)
+* [List of Adapted Codes](https://github.com/copads/copads/wiki/List-of-Adapted-Codes)
