@@ -22,44 +22,60 @@ The following is the list of currently tested features in COPADS, separated into
 ***
 
 **[Distances between Objects] [file = objectdistances.py]**
-*  [added in v0.4] Minkowski, Manhattan, Canberra, Bray and Curtis, Cosine, Tanimoto
-*  [added in v0.3] Matching, Anderberg, Forbes, Hamann, Simpson, Russel and Rao, Roger and Tanimoto, Sokal and Sneath, Buser, Fossum, Yule, McConnaughey, Stiles, Pearson, Dennis, Tulloss, Gower and Legendre
-*  [added in v0.1] Jaccard, Dice, Ochiai, Sokal and Michener, Hamming, Euclidean, Kulczynski
+
+    [added in v0.4] Minkowski, Manhattan, Canberra, Bray and Curtis
+    [added in v0.4] Cosine, Tanimoto
+    [added in v0.3] Matching, Anderberg, Forbes, Hamann, Simpson, Russel and Rao
+    [added in v0.3] Roger and Tanimoto, Sokal and Sneath, Buser, Fossum, Yule
+    [added in v0.3] McConnaughey, Stiles, Pearson, Dennis, Tulloss, Gower and Legendre
+    [added in v0.1] Jaccard, Dice, Ochiai, Sokal and Michener, Hamming, Euclidean, Kulczynski
 
 **[Graph Data Structures] [file = graph.py]**
-*  [added in v0.1] Create edgeless graph (only vertices)
-*  [added in v0.1] Create graph from edge list
-*  [added in v0.1] Find the shortest path between 2 vertices using Dijkstra algorithm
+
+    [added in v0.1] Create edgeless graph (only vertices)
+    [added in v0.1] Create graph from edge list
+    [added in v0.1] Find the shortest path between 2 vertices using Dijkstra algorithm
 
 **[Hash Generators] [file = hash.py]**
-*  [added in v0.4.1] Circular file hash
-*  [added in v0.4.1] Repeated file hashing in forward / backward directions
+
+    [added in v0.4.1] Circular file hash
+    [added in v0.4.1] Repeated file hashing in forward / backward directions
 
 **[Mathematical and Physical Constants] [file = constants.py]**
-*  [added in v0.1] Euler's gamma constant, Golden ratio, 2 - Golden ratio, Pi, 2 Pi, 180 Pi, Half of Pi, Inverse of 180 Pi and 2 Pi, Square root of 2 and 2 Pi, Natural logarithm of 10, 2, and Pi, Inverse of natural logarithm of 10 and 2
+
+    [added in v0.1] Euler's gamma constant
+    [added in v0.1] Golden ratio, 2 - Golden ratio
+    [added in v0.1] Pi, 2 Pi, 180 Pi, Half of Pi
+    [added in v0.1] Inverse of 180 Pi and 2 Pi
+    [added in v0.1] Square root of 2 and 2 Pi
+    [added in v0.1] Natural logarithm of 10, 2, and Pi
+    [added in v0.1] Inverse of natural logarithm of 10 and 2
 
 **[Mathematical Operations] [file = operations.py]**
-*  [added in v0.2] Sampling with or without replacement
-*  [added in v0.1] Modulus 2, Boolean
+
+    [added in v0.2] Sampling with or without replacement
+    [added in v0.1] Modulus 2, Boolean
 
 **[Matrix Data Structures] [file = matrix.py]**
-*  [added in v0.1] Matrix addition, subtraction, multiplication and transposition
-*  [added in v0.1] Element-wise matrix multiplication and division
-*  [added in v0.1] Determinant calculation
-*  [added in v0.1] Matrix minor by row or column
-*  [added in v0.1] Conjugate gradient and bi-conjugate gradient calculation on sparse matrix
+
+    [added in v0.1] Matrix addition, subtraction, multiplication and transposition
+    [added in v0.1] Element-wise matrix multiplication and division
+    [added in v0.1] Determinant calculation
+    [added in v0.1] Matrix minor by row or column
+    [added in v0.1] Conjugate gradient and bi-conjugate gradient calculation on sparse matrix
 
 **[Numerical Recipe Functions] [file = nrpy.py]**
-*  [added in v0.1] Bessel function I, J, K, Y and Modified Bessel function
-*  [added in v0.1] Incomplete Beta function
-*  [added in v0.1] Binomial coefficient
-*  [added in v0.1] Chebyshev evaluation
-*  [added in v0.1] Complete and Incomplete Gamma function
-*  [added in v0.1] Error function (a special incomplete gamma function)
-*  [added in v0.1] Complementary error function (a special incomplete gamma function)
-*  [added in v0.1] Continued fraction approx'n of the incomplete gamma function
-*  [added in v0.1] Series approximation to the incomplete gamma function
-*  [added in v0.1] Factorial and its natural logarithm
+
+    [added in v0.1] Bessel function I, J, K, Y and Modified Bessel function
+    [added in v0.1] Incomplete Beta function
+    [added in v0.1] Binomial coefficient
+    [added in v0.1] Chebyshev evaluation
+    [added in v0.1] Complete and Incomplete Gamma function
+    [added in v0.1] Error function (a special incomplete gamma function)
+    [added in v0.1] Complementary error function (a special incomplete gamma function)
+    [added in v0.1] Continued fraction approx'n of the incomplete gamma function
+    [added in v0.1] Series approximation to the incomplete gamma function
+    [added in v0.1] Factorial and its natural logarithm
 
 **[Sample Statistic] [file = samplestatistics.py]**
 
@@ -70,7 +86,7 @@ The following is the list of currently tested features in COPADS, separated into
     [added in v0.1] Range and Mid-range
     [added in v0.1] Variance and Variation
 
-[Statistical Distributions] [file = statisticsdistribution.py]
+**[Statistical Distributions] [file = statisticsdistribution.py]**
 
     [added in v0.4] Cauchy Distribution
     [added in v0.4] Cosine Distribution
@@ -91,7 +107,7 @@ The following is the list of currently tested features in COPADS, separated into
     [added in v0.2] Uniform Distribution
     [added in v0.1] Normal Distribution
 
-[Statistical Hypothesis Tests] [file = hypothesis.py]
+**[Statistical Hypothesis Tests] [file = hypothesis.py]**
 
     [added in v0.4] The median test of two populations
     [added in v0.4] The x2-test for compatibility of K counts
@@ -116,11 +132,11 @@ The following is the list of currently tested features in COPADS, separated into
     [added in v0.1] Z-test for correlated proportions
     [added in v0.1] Spearman rank correlation test (paired observations)
 
-[Tree Data Structures] [file = treenodes.py, tree.py]
+**[Tree Data Structures] [file = treenodes.py, tree.py]**
 
     [added in v0.1] Insertion and deletion for Red-Black tree
 
-[Genetic Algorithm Framework] [file = genetic.py]
+**[Genetic Algorithm Framework] [file = genetic.py]**
 
     [added in v0.4] Concepts on Chromosome, Organism and Population are based on biological hierarachy (An organism contains one or more chromosomes. A population contains one or more organisms.)
     [added in v0.4] Random mutation and specific (known) mutation within a chromosome
@@ -136,7 +152,7 @@ The following is the list of currently tested features in COPADS, separated into
     [added in v0.4] Revive a frozen population from file
     [added in v0.4] Functions for rapid population construction and simulation
 
-[BrainFuck derivative - Loose Circular Brainfuck (LCBF)] [file = lc_bf.py]
+**[BrainFuck derivative - Loose Circular Brainfuck (LCBF)] [file = lc_bf.py]**
 More information in LCBF page in Esolangs wiki
 
     [added in v0.4] Increment / Decrement operators
@@ -144,7 +160,7 @@ More information in LCBF page in Esolangs wiki
     [added in v0.4] Call out / Accept operators
     [added in v0.4] Open / Close loop
 
-[BrainFuck derivative - Nucleotide Brainfuck (nBF)] [file = lc_bf.py]
+**[BrainFuck derivative - Nucleotide Brainfuck (nBF)] [file = lc_bf.py]**
 More information in nBF page in Esolangs wiki
 
     [added in v0.4] Increment / Decrement operators
@@ -153,7 +169,7 @@ More information in nBF page in Esolangs wiki
     [added in v0.4] Open / Close loop
     [added in v0.4] random operator
 
-[BrainFuck derivative - Ragaraja] [file = lc_bf.py]
+**[BrainFuck derivative - Ragaraja] [file = lc_bf.py]**
 More information in Ragaraja page in Esolangs wiki
 
     [added in v0.4] 349 tested operations / bytecode (Ragaraja code version 1; please see Ragaraja page for specifications)
