@@ -1,4 +1,4 @@
-Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. [Abstract] [PDF] [Zipped Codes]
+Ling, MHT. 2009. Compendium of Distributions, I: Beta, Binomial, Chi-Square, F, Gamma, Geometric, Poisson, Student's t, and Uniform. The Python Papers Source Codes 1:4. [[Abstract](http://ojs.pythonpapers.org/index.php/tppsc/article/view/84)] [[PDF](http://ojs.pythonpapers.org/index.php/tppsc/article/view/84/84)] [[Zipped Codes](http://ojs.pythonpapers.org/index.php/tppsc/article/view/84/85)]
 
 > This paper is the first of a series to implement routines to calculate statistical distributions which forms the basis of other statistical tests. 
 
