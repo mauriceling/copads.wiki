@@ -8,8 +8,10 @@ However, I always felt a need to be able to describe algorithms/codes in an un-a
 
 In this respect, I designed BeSSY (Behavioural Specification System) which no more than high-school mathematics (arithmetic, sets theory, functions, and Boolean algebra) as a basis to describe software systems. Functions and logic (in the form of boolean algebra) is an important aspect of computer programming; hence, is a bridge to convert a specification to skeletal source codes.
 
+At the same time, I always feel that COPADS needs to be used - "Powered by COPADS" or something in that line. COPADS is primarily a library for Python programmers, including myself. 
+
 ### Other pages / documentation
 * [Annotated Publications from this Project](https://github.com/copads/copads/wiki/Annotate-Publications-from-COPADS)
-* [List of Adapted Codes](https://github.com/copads/copads/wiki/List-of-Adapted-Codes)
-* [Tested Features in COPADS](https://github.com/copads/copads/wiki/Tested-Features-in-COPADS)
+* [[List of Adapted Codes]]
+* [[Tested Features in COPADS]]
 * [BeSSY: Behavioural Specification System](https://github.com/copads/copads/wiki/BeSSY-%28Behavioural-Specification-System%29)
